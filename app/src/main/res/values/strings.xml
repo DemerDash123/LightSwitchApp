@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Room Light</string>
+    <string name="tile_label">Room light</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_offline">Not connected</string>
+    <string name="turn_on">Turn ON</string>
+    <string name="turn_off">Turn OFF</string>
+    <string name="turn_off_in">Turn off in</string>
+    <string name="light_on">Light is ON</string>
+    <string name="light_off">Light is OFF</string>
+    <string name="off_in">off in %d min</string>
+    <string name="not_connected">Not connected. Same Wi-Fi?</string>
+    <string name="not_reached">Could not reach the light switch</string>
+    <string name="no_address">Tap the gear to set the address</string>
+    <string name="address_title">Light switch address</string>
+    <string name="address_help">Type the address from the Serial Monitor, for example http://192.168.1.200</string>
+    <string name="save">Save</string>
+    <string name="settings">Settings</string>
+</resources>
